@@ -1,0 +1,41 @@
+[
+  {
+    "recall@5": 1.0,
+    "mrr": 1.0,
+    "BLEU_MSA": 25.96116483162409,
+    "chrF_MSA": 58.08803942808161,
+    "COMET_MSA": 0.0,
+    "BERTScore_F_MSA": 0.8763980269432068,
+    "BLEU_DIALECT": 9.015145239866046,
+    "chrF_DIALECT": 42.4163547120155,
+    "COMET_DIALECT": 0.0,
+    "BERTScore_F_DIALECT": 0.8120077252388,
+    "mode": "baseline"
+  },
+  {
+    "recall@5": 1.0,
+    "mrr": 1.0,
+    "BLEU_MSA": 75.45632444342736,
+    "chrF_MSA": 79.90588034621423,
+    "COMET_MSA": 0.0,
+    "BERTScore_F_MSA": 0.9313961863517761,
+    "BLEU_DIALECT": 74.98205395082358,
+    "chrF_DIALECT": 79.27314348039958,
+    "COMET_DIALECT": 0.0,
+    "BERTScore_F_DIALECT": 0.9299119114875793,
+    "mode": "proposed_nmt"
+  },
+  {
+    "recall@5": 1.0,
+    "mrr": 1.0,
+    "BLEU_MSA": 59.192648507846364,
+    "chrF_MSA": 77.01713285521609,
+    "COMET_MSA": 0.0,
+    "BERTScore_F_MSA": 0.9263761639595032,
+    "BLEU_DIALECT": 79.11210199876035,
+    "chrF_DIALECT": 82.76809325400801,
+    "COMET_DIALECT": 0.0,
+    "BERTScore_F_DIALECT": 0.9426978826522827,
+    "mode": "proposed_llm"
+  }
+]

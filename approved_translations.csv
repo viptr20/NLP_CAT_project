@@ -1,0 +1,2 @@
+source_text,target_language,dialect,scenario,game_type,tone,age_rating,mode,approved_translation
+"""Rev up your engines! Today's race takes you through the ancient trade routes of Najd. Watch out for holographic sandstorms and camel caravans!""",msa,,,,,12,proposed_llm,"""راجعوا محركاتكم! سباق اليوم يأخذكم من خلال طرق التجارة القديمة لنجد. احترسوا من العواصف الرملية المجسمة وعربات الجمل!"""
